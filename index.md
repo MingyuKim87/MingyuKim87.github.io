@@ -121,9 +121,9 @@ International Journal of Naval Architecture and Ocean Engineering, Vol. 7(3), 20
 
 
 **<span style="font-family:Raleway; font-size:1.2em;">Appearance-Preserving Simplification Of Non-Watertight CAD Models Using NeuS-Guided Outer Shell Extraction</span>**  
-*To Appear*  
-Taejoo Um, Soonjo Kwon, <U>Mingyu Kim</U>, Sungchan Park and Minjoo Choi  
-Journal of Computational Design and Engineering  
+[[paper]][ngse_jcde]  
+Taejoo Um, Sungchan Park, Soonjo Kwon, <U>Mingyu Kim</U> and Minjoo Choi  
+Journal of Computational Design and Engineering, Vol. 13(11), 2026  
 
 
 **<span style="font-family:Raleway; font-size:1.2em;">  Meta-learning Amidst Heterogeneity and Ambiguity </span>**  
@@ -265,6 +265,7 @@ Journal of the Society of Korea Industrial and Systems Engineering (*Domestic*),
 [sgf_openreview]: https://openreview.net/forum?id=EA80Zib9UI      
 [sgf_code]: https://github.com/MingyuKim87/SGF           
 [llmasui_paper]: https://www.sciencedirect.com/science/article/abs/pii/S0029801826011789     
+[ngse_jcde]: https://academic.oup.com/jcde/article/13/11/149/9013339
 [steertta_workshop]: https://openreview.net/forum?id=iV0WBCDGcx    
 [remasking_arxiv]: https://arxiv.org/abs/2609.34509
 [remasking_workshop]: <https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/BeNTo/Authors&referrer=%5BHomepage%5D(%2F)>
