@@ -50,9 +50,9 @@ Email : mgyukim [at] kookmin.ac.kr
 <hr>
 
 **<span style="font-family:Raleway; font-size:1.2em;">Low-Confidence Remasking Traps Flexibility: Realizing Arbitrary-Order Potential for Diverse Rollouts in Diffusion LLMs</span>**  
-[[paper]][remasking_iclr][[arXiv]][remasking_arxiv]  
+[[paper]][remasking_arxiv]  
 Moongyu Jeon<sup>*</sup>, Dongjae Jeon<sup>*</sup>, Bumjun Kim, <U>Mingyu Kim</U><sup>†</sup> and Albert No<sup>†</sup> &nbsp; (<sup>*</sup> Equal contribution, <sup>†</sup> Co-corresponding authors)  
-International Conference on Learning Representations (ICLR) 2027
+International Conference on Learning Representations (ICLR) 2027, San Francisco, CA
 
 **<span style="font-family:Raleway; font-size:1.2em;">Safety-Guided Flow (SGF): A Unified Framework for Negative Guidance in Safe Generation</span>**  
 [[paper]][sgf_openreview][[code]][sgf_code]   
@@ -266,7 +266,6 @@ Journal of the Society of Korea Industrial and Systems Engineering (*Domestic*),
 [sgf_code]: https://github.com/MingyuKim87/SGF           
 [llmasui_paper]: https://www.sciencedirect.com/science/article/abs/pii/S0029801826011789     
 [steertta_workshop]: https://openreview.net/forum?id=iV0WBCDGcx    
-[remasking_iclr]: https://openreview.net/forum?id=bxbncwWzXX
 [remasking_arxiv]: https://arxiv.org/abs/2609.34509
 [remasking_workshop]: <https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/BeNTo/Authors&referrer=%5BHomepage%5D(%2F)>
 [single_step_workshop]: <https://openreview.net/forum?id=tiFsyANbEP&referrer=%5Bthe%20profile%20of%20Mingyu%20Kim%5D(%2Fprofile%3Fid%3D~Mingyu_Kim2)>
