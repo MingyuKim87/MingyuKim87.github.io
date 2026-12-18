@@ -52,7 +52,7 @@ Email : mgyukim [at] kookmin.ac.kr
 **<span style="font-family:Raleway; font-size:1.2em;">Low-Confidence Remasking Traps Flexibility: Realizing Arbitrary-Order Potential for Diverse Rollouts in Diffusion LLMs</span>**  
 [[paper]][remasking_arxiv]  
 Moongyu Jeon<sup>*</sup>, Dongjae Jeon<sup>*</sup>, Bumjun Kim, <U>Mingyu Kim</U><sup>†</sup> and Albert No<sup>†</sup> &nbsp; (<sup>*</sup> Equal contribution, <sup>†</sup> Co-corresponding authors)  
-International Conference on Learning Representations (ICLR) 2027, San Francisco, CA
+International Conference on Learning Representations (ICLR) 2027, San Francisco
 
 **<span style="font-family:Raleway; font-size:1.2em;">Safety-Guided Flow (SGF): A Unified Framework for Negative Guidance in Safe Generation</span>**  
 [[paper]][sgf_openreview][[code]][sgf_code]   
