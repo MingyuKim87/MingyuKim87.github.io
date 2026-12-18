@@ -9,6 +9,11 @@ layout: page
 I am an Assistant Professor in the Department of Artificial Intelligence at Kookmin University, where I lead the [Probabilistic Machine Learning Lab (PML)][pml]. Previously, I was a CIFAR AI Safety Postdoctoral Fellow and a postdoctoral research fellow in the Department of Computer Science at the University of British Columbia (UBC). I received my Ph.D. in Artificial Intelligence from KAIST under the supervision of Prof. [Se-Young Yun][seyoung-yun]. Before starting my Ph.D., I worked as a research engineer at Samsung Heavy Industries. I also received an M.S. in Ocean Systems Engineering from KAIST under the supervision of Prof. [Hyun Chung][hyun-chung], and a B.S. in Industrial Engineering from Konkuk University. My research interests include safe AI, generative models, probabilistic machine learning, generalization, few-shot learning, meta-learning, Bayesian models, and variational inference. Here is my [CV].     
 
 
+## News
+<hr>
+
+- **Dec 2026** · [Low-Confidence Remasking Traps Flexibility][remasking_arxiv] was accepted to the **ICLR 2027 main conference**. I am a co-corresponding author.
+
 ## Contact 
 
 Email : mgyukim [at] kookmin.ac.kr  
@@ -48,6 +53,11 @@ Email : mgyukim [at] kookmin.ac.kr
 
 ## Conference Publications (**Peer reviewed**)
 <hr>
+
+**<span style="font-family:Raleway; font-size:1.2em;">Low-Confidence Remasking Traps Flexibility: Realizing Arbitrary-Order Potential for Diverse Rollouts in Diffusion LLMs</span>**  
+[[paper]][remasking_iclr][[arXiv]][remasking_arxiv]  
+Moongyu Jeon<sup>*</sup>, Dongjae Jeon<sup>*</sup>, Bumjun Kim, <U>Mingyu Kim</U><sup>†</sup> and Albert No<sup>†</sup> &nbsp; (<sup>*</sup> Equal contribution, <sup>†</sup> Co-corresponding authors)  
+International Conference on Learning Representations (ICLR) 2027
 
 **<span style="font-family:Raleway; font-size:1.2em;">Safety-Guided Flow (SGF): A Unified Framework for Negative Guidance in Safe Generation</span>**  
 [[paper]][sgf_openreview][[code]][sgf_code]   
@@ -261,6 +271,8 @@ Journal of the Society of Korea Industrial and Systems Engineering (*Domestic*),
 [sgf_code]: https://github.com/MingyuKim87/SGF           
 [llmasui_paper]: https://www.sciencedirect.com/science/article/abs/pii/S0029801826011789     
 [steertta_workshop]: https://openreview.net/forum?id=iV0WBCDGcx    
+[remasking_iclr]: https://openreview.net/forum?id=bxbncwWzXX
+[remasking_arxiv]: https://arxiv.org/abs/2609.34509
 [remasking_workshop]: <https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/BeNTo/Authors&referrer=%5BHomepage%5D(%2F)>
 [single_step_workshop]: <https://openreview.net/forum?id=tiFsyANbEP&referrer=%5Bthe%20profile%20of%20Mingyu%20Kim%5D(%2Fprofile%3Fid%3D~Mingyu_Kim2)>
 [ellis]: https://ellis.eu/phd-postdoc  
